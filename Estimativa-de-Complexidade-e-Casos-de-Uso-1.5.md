@@ -59,5 +59,6 @@ Tipo de manipulação: Ler
 
 PUC total: 22,9 <br>
 Esforço total -> 22,9 * 20 = 458 h/puc <br>
-Dias de trabalho -> tHoras / (tEquipe*tHorasTrabalho): 458 / (1*8) = 58 dias <br>
+Dias de trabalho -> tHoras / (tEquipe*tHorasTrabalho): <br>
+458 / (1*8) = 58 dias <br>
 Preço por pessoa/equipe: 37.120
